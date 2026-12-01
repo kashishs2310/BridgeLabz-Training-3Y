@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Q4 - Special Offer Banner</title>
+  <style>
+    body{font-family:Arial,sans-serif;max-width:800px;margin:20px auto;padding:0 16px;background:#f5f7fa;color:#222}
+    header,footer{text-align:center}
+    button{padding:8px 14px;margin:4px;cursor:pointer;border:0;border-radius:4px;background:#2563eb;color:#fff}
+    button:hover{background:#1d4ed8}
+    input,select{padding:8px;margin:4px}
+    .banner{padding:14px;margin:8px 0;border-radius:6px;color:#fff;text-align:center}
+    .b1{background:#e11d48}.b2{background:#7c3aed}.b3{background:#059669}.b4{background:#d97706}.b5{background:#0891b2}
+    #rotator{position:relative;height:70px}
+    .slide{position:absolute;inset:0;display:none;padding:20px;text-align:center;color:#fff;border-radius:6px}
+  </style>
+</head>
+<body>
+  <header><h1>Special Offers</h1></header>
+  <main>
+    <section id="controls">
+      <h2>Banner Controls</h2>
+      <label for="bannerSelect">Select banner:</label>
+      <select id="bannerSelect">
+        <option value="#banner1">Banner 1</option><option value="#banner2">Banner 2</option>
+        <option value="#banner3">Banner 3</option><option value="#banner4">Banner 4</option>
+        <option value="#banner5">Banner 5</option>
+      </select><br>
+      <button id="hideBtn">Hide</button><button id="showBtn">Show</button>
+      <button id="slideUpBtn">Slide Up</button><button id="slideDownBtn">Slide Down</button>
+      <button id="fadeOutBtn">Fade Out</button><button id="fadeInBtn">Fade In</button>
+      <div class="banner b1" id="banner1">Banner 1: Flat 50% off on electronics</div>
+      <div class="banner b2" id="banner2">Banner 2: Buy 1 Get 1 Free on fashion</div>
+      <div class="banner b3" id="banner3">Banner 3: Free delivery on orders above Rs. 499</div>
+      <div class="banner b4" id="banner4">Banner 4: Extra 10% cashback with UPI</div>
+      <div class="banner b5" id="banner5">Banner 5: Weekend sale starts Friday</div>
+    </section>
+    <section>
+      <h2>Auto-Rotating Offers (every 5 seconds)</h2>
+      <div id="rotator">
+        <div class="slide b1">Offer 1: Mega Electronics Sale</div>
+        <div class="slide b2">Offer 2: New Arrivals in Fashion</div>
+        <div class="slide b3">Offer 3: Grocery Combo Deals</div>
+        <div class="slide b4">Offer 4: Home Decor Bonanza</div>
+        <div class="slide b5">Offer 5: Back to School Specials</div>
+      </div>
+    </section>
+  </main>
+  <footer><p>&copy; 2026 Offers</p></footer>
+  <!-- jQuery library (CDN) followed by this question's script -->
+  <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+  <script src="q4.js"></script>
+</body>
+</html>

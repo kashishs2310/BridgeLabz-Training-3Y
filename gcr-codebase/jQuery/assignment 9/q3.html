@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Q3 - Interactive FAQ</title>
+  <style>
+    body{font-family:Arial,sans-serif;max-width:800px;margin:20px auto;padding:0 16px;background:#f5f7fa;color:#222}
+    header,footer{text-align:center}
+    button{padding:8px 14px;margin:4px;cursor:pointer;border:0;border-radius:4px;background:#2563eb;color:#fff}
+    button:hover{background:#1d4ed8}
+    input,select{padding:8px;margin:4px}
+    .faq-item{background:#fff;border:1px solid #ddd;margin:8px 0;padding:10px;transition:background .2s}
+    .question{margin:0;cursor:pointer}
+    .answer{display:none;margin-top:8px}
+  </style>
+</head>
+<body>
+  <header>
+    <h1>Frequently Asked Questions</h1>
+    <p>Click a question to toggle, double-click any question to collapse all.</p>
+  </header>
+  <main>
+    <section id="faq">
+      <article class="faq-item"><h3 class="question">What is jQuery?</h3>
+        <div class="answer"><p>jQuery is a JavaScript library that simplifies DOM handling and events.</p><input type="text" placeholder="Your follow-up"></div></article>
+      <article class="faq-item"><h3 class="question">How do I include jQuery?</h3>
+        <div class="answer"><p>Add a script tag pointing to a CDN or a local copy of the library.</p><input type="text" placeholder="Your follow-up"></div></article>
+      <article class="faq-item"><h3 class="question">What does $(document).ready() do?</h3>
+        <div class="answer"><p>It runs your code once the DOM has fully loaded.</p><input type="text" placeholder="Your follow-up"></div></article>
+      <article class="faq-item"><h3 class="question">Can jQuery do animations?</h3>
+        <div class="answer"><p>Yes, using methods like fadeIn(), slideUp() and animate().</p><input type="text" placeholder="Your follow-up"></div></article>
+      <article class="faq-item"><h3 class="question">Is jQuery still relevant?</h3>
+        <div class="answer"><p>It is still widely used in existing websites and plugins.</p><input type="text" placeholder="Your follow-up"></div></article>
+    </section>
+  </main>
+  <footer><p>&copy; 2026 FAQ Page</p></footer>
+  <!-- jQuery library (CDN) followed by this question's script -->
+  <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+  <script src="q3.js"></script>
+</body>
+</html>

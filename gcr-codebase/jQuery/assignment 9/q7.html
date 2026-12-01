@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Q7 - Search Courses</title>
+  <style>
+    body{font-family:Arial,sans-serif;max-width:800px;margin:20px auto;padding:0 16px;background:#f5f7fa;color:#222}
+    header,footer{text-align:center}
+    button{padding:8px 14px;margin:4px;cursor:pointer;border:0;border-radius:4px;background:#2563eb;color:#fff}
+    button:hover{background:#1d4ed8}
+    input,select{padding:8px;margin:4px}
+    #courseList{list-style:none;padding:0}
+    .course{background:#fff;border:1px solid #ddd;padding:10px;margin:6px 0}
+    .course h3{margin:0 0 4px}
+    #count{font-weight:bold}
+  </style>
+</head>
+<body>
+  <header><h1>Search Courses</h1></header>
+  <main>
+    <section>
+      <label for="search">Search:</label>
+      <input type="text" id="search" placeholder="Type a course name...">
+      <button id="clearBtn">Clear</button>
+      <p id="count"></p>
+      <ul id="courseList">
+        <li class="course"><h3 class="title">JavaScript Fundamentals</h3><p>Variables, functions and ES6.</p></li>
+        <li class="course"><h3 class="title">Advanced JavaScript</h3><p>Closures, async and prototypes.</p></li>
+        <li class="course"><h3 class="title">HTML and CSS Basics</h3><p>Build your first web pages.</p></li>
+        <li class="course"><h3 class="title">Python for Beginners</h3><p>Start coding with Python.</p></li>
+        <li class="course"><h3 class="title">Cybersecurity Essentials</h3><p>Threats, defences and networks.</p></li>
+        <li class="course"><h3 class="title">Ethical Hacking</h3><p>Penetration testing basics.</p></li>
+        <li class="course"><h3 class="title">Data Structures in Java</h3><p>Arrays, lists, trees and graphs.</p></li>
+        <li class="course"><h3 class="title">jQuery in Practice</h3><p>DOM and events made easy.</p></li>
+      </ul>
+    </section>
+  </main>
+  <footer><p>&copy; 2026 Learning Platform</p></footer>
+  <!-- jQuery library (CDN) followed by this question's script -->
+  <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+  <script src="q7.js"></script>
+</body>
+</html>

@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Q8 - Dynamic Blog Posts</title>
+  <style>
+    body{font-family:Arial,sans-serif;max-width:800px;margin:20px auto;padding:0 16px;background:#f5f7fa;color:#222}
+    header,footer{text-align:center}
+    button{padding:8px 14px;margin:4px;cursor:pointer;border:0;border-radius:4px;background:#2563eb;color:#fff}
+    button:hover{background:#1d4ed8}
+    input,select{padding:8px;margin:4px}
+    .post{background:#fff;border:1px solid #ddd;padding:10px;margin:8px 0}
+    .post.hl{background:#fff3b0;border-color:#d97706}
+    .post h3{margin:4px 0}
+    .tag{display:inline-block;background:#e0e7ff;color:#3730a3;padding:2px 8px;border-radius:10px;margin:2px;font-size:13px}
+    .small{padding:4px 8px;font-size:12px;background:#64748b}
+  </style>
+</head>
+<body>
+  <header><h1>Blog Admin Panel</h1></header>
+  <main>
+    <section>
+      <button id="addPost">Add New Post</button>
+      <button id="prependPost">Prepend Featured Post</button>
+      <button id="removeLast">Remove Last Post</button><br>
+      <label for="tagInput">Tag text:</label>
+      <input type="text" id="tagInput" value="new">
+      <label for="keyword">Keyword:</label>
+      <input type="text" id="keyword" placeholder="e.g. jQuery">
+      <button id="highlightBtn">Highlight Posts</button>
+    </section>
+    <section id="postList">
+      <article class="post"><h3 class="post-title">Getting Started with jQuery</h3><p>Learn selectors and events.</p>
+        <button class="small tag-before">Tag Before Title</button><button class="small tag-after">Tag After Title</button></article>
+      <article class="post"><h3 class="post-title">CSS Grid Tips</h3><p>Build layouts quickly.</p>
+        <button class="small tag-before">Tag Before Title</button><button class="small tag-after">Tag After Title</button></article>
+      <article class="post"><h3 class="post-title">Cybersecurity for Students</h3><p>Start with the basics.</p>
+        <button class="small tag-before">Tag Before Title</button><button class="small tag-after">Tag After Title</button></article>
+      <article class="post"><h3 class="post-title">Async JavaScript Explained</h3><p>Promises and async/await.</p>
+        <button class="small tag-before">Tag Before Title</button><button class="small tag-after">Tag After Title</button></article>
+      <article class="post"><h3 class="post-title">Git Workflow Basics</h3><p>Commit, branch and merge.</p>
+        <button class="small tag-before">Tag Before Title</button><button class="small tag-after">Tag After Title</button></article>
+    </section>
+  </main>
+  <footer><p>&copy; 2026 Blog</p></footer>
+  <!-- jQuery library (CDN) followed by this question's script -->
+  <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+  <script src="q8.js"></script>
+</body>
+</html>

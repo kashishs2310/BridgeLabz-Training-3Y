@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Q9 - Multi-jQuery Widgets</title>
+  <style>
+    body{font-family:Arial,sans-serif;max-width:800px;margin:20px auto;padding:0 16px;background:#f5f7fa;color:#222}
+    header,footer{text-align:center}
+    button{padding:8px 14px;margin:4px;cursor:pointer;border:0;border-radius:4px;background:#2563eb;color:#fff}
+    .widget{background:#fff;border:2px solid #ddd;padding:12px;margin:12px 0;border-radius:6px}
+    .widget.active{border-color:#16a34a;box-shadow:0 0 8px #16a34a66}
+    .slides{position:relative;height:60px}
+    .slide{position:absolute;inset:0;display:none;padding:18px;text-align:center;color:#fff;border-radius:6px}
+    .s1{background:#e11d48}.s2{background:#7c3aed}.s3{background:#059669}
+    #modal{display:none;position:fixed;inset:0;background:rgba(0,0,0,.5);z-index:10}
+    #modalBox{background:#fff;width:300px;margin:120px auto;padding:20px;border-radius:8px;text-align:center}
+    .tip{position:absolute;background:#111;color:#fff;padding:4px 8px;border-radius:4px;font-size:13px;z-index:20}
+    .hover-me{display:inline-block;margin:6px;padding:8px;background:#e0e7ff;border-radius:4px;cursor:help}
+  </style>
+</head>
+<body>
+  <header>
+    <h1>Multi-jQuery Dashboard</h1>
+    <p id="versions"></p>
+  </header>
+  <main>
+    <section class="widget" id="carouselWidget">
+      <h2>Carousel (jQuery version 1)</h2>
+      <div class="slides">
+        <div class="slide s1">Slide 1: Welcome</div>
+        <div class="slide s2">Slide 2: New Features</div>
+        <div class="slide s3">Slide 3: Contact Us</div>
+      </div>
+      <button id="prev">Prev</button><button id="next">Next</button>
+    </section>
+    <section class="widget" id="notifyWidget">
+      <h2>Notifications (jQuery version 2)</h2>
+      <button id="openModal">Show Notification</button>
+    </section>
+    <section class="widget" id="tooltipWidget">
+      <h2>Tooltips (jQuery version 2)</h2>
+      <span class="hover-me" data-tooltip="This is the Home tooltip">Home</span>
+      <span class="hover-me" data-tooltip="This is the Profile tooltip">Profile</span>
+      <span class="hover-me" data-tooltip="This is the Settings tooltip">Settings</span>
+    </section>
+  </main>
+
+  <div id="modal" role="dialog" aria-modal="true">
+    <div id="modalBox"><p>You have 3 new notifications!</p><button id="closeModal">Close</button></div>
+  </div>
+  <footer><p>&copy; 2026 Dashboard</p></footer>
+
+  <!-- jQuery.noConflict(true) hands the global $ and jQuery back after each load,
+       so each version is kept in its own variable (jq1 and jq2). -->
+  <script src="https://code.jquery.com/jquery-1.12.4.min.js"></script>
+  <script>var jq1 = jQuery.noConflict(true);</script>
+
+  <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+  <script>var jq2 = jQuery.noConflict(true);</script>
+
+  <script src="q9.js"></script>
+</body>
+</html>

@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Q2 - Product Highlight</title>
+  <style>
+    body{font-family:Arial,sans-serif;max-width:800px;margin:20px auto;padding:0 16px;background:#f5f7fa;color:#222}
+    header,footer{text-align:center}
+    button{padding:8px 14px;margin:4px;cursor:pointer;border:0;border-radius:4px;background:#2563eb;color:#fff}
+    button:hover{background:#1d4ed8}
+    input,select{padding:8px;margin:4px}
+    .product{background:#fff;border:1px solid #ddd;padding:12px;margin:8px 0;position:relative;cursor:pointer}
+    .product.highlight{background:#fff3b0}
+    .product.discounted{border-left:6px solid #16a34a}
+    .product.discounted .price{color:#16a34a;font-weight:bold}
+    .details{display:none;color:#555;margin-top:6px}
+    .fav{position:absolute;right:12px;top:12px;font-size:26px;color:#999}
+    .fav.selected{color:crimson}
+  </style>
+</head>
+<body>
+  <header>
+    <h1>Product Highlight</h1>
+    <p>Click a product to highlight it, hover for details, use the heart to favorite.</p>
+  </header>
+  <main>
+    <section id="products">
+      <article class="product" data-stock="12" data-discount="20">
+        <h3>Wireless Headphones</h3><p class="price">Rs. 2,000 (20% off)</p>
+        <div class="details">Bluetooth 5.0, 30-hour battery, noise isolation.</div>
+        <span class="fav" title="Favorite">&#9829;</span>
+      </article>
+      <article class="product" data-stock="5">
+        <h3>Smart Watch</h3><p class="price">Rs. 4,500</p>
+        <div class="details">Heart-rate monitor, 7-day battery, water resistant.</div>
+        <span class="fav" title="Favorite">&#9829;</span>
+      </article>
+      <article class="product" data-stock="0" data-discount="10">
+        <h3>Gaming Mouse</h3><p class="price">Rs. 1,200 (10% off)</p>
+        <div class="details">16000 DPI, RGB lighting, 6 programmable buttons.</div>
+        <span class="fav" title="Favorite">&#9829;</span>
+      </article>
+      <article class="product" data-stock="30">
+        <h3>USB-C Cable</h3><p class="price">Rs. 300</p>
+        <div class="details">1 metre braided cable, fast charging support.</div>
+        <span class="fav" title="Favorite">&#9829;</span>
+      </article>
+      <article class="product" data-stock="0">
+        <h3>Laptop Stand</h3><p class="price">Rs. 900</p>
+        <div class="details">Adjustable aluminium stand, foldable.</div>
+        <span class="fav" title="Favorite">&#9829;</span>
+      </article>
+    </section>
+  </main>
+  <footer><p>&copy; 2026 Shop</p></footer>
+  <!-- jQuery library (CDN) followed by this question's script -->
+  <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+  <script src="q2.js"></script>
+</body>
+</html>
